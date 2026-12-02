@@ -1,0 +1,9 @@
+PACKING LIST No. BW-PL-7781 to Invoice BW-INV-7781 dated 2026-11-18
+
+No | Description            | Qty  | Cartons | Net, kg | Gross, kg
+1  | Electric kettle 1.7 L  | 1200 | 200     | 1,320.0 | 1,560.0
+2  | LED panel light 40 W   | 800  | 200     | 1,760.0 | 2,040.0
+3  | Hair dryer 1800 W      | 1000 | 100     |   650.0 |   780.0
+   TOTAL                    |      | 500     | 3,730.0 | 4,380.0
+
+Packages: 500 cartons on 20 pallets. Truck: 01 A 777 AA / trailer 01 XA 1234

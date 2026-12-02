@@ -1,0 +1,12 @@
+COMMERCIAL INVOICE No. BW-INV-7781        Date: 2026-11-18
+Contract: TSI-2026-014 of 15.09.2026     Terms: FCA Shenzhen (Incoterms 2020)
+Seller: Brightway Home Appliances Co., Ltd., 88 Nanshan Ave, Shenzhen, China
+Buyer: "TOSHKENT SAVDO INVEST" LLC, 12 Amir Temur str., Tashkent, Uzbekistan, STIR 305123456
+Currency: USD
+
+No | Description                                   | Brand      | Qty  | Unit | Unit price | Amount
+1  | Electric kettle, stainless steel, 1.7 L, 2200 W | BRIGHTWAY | 1200 | pcs  | 9.50       | 11,400.00
+2  | LED panel light 600x600 mm, 40 W, 220 V        | BRIGHTWAY | 800  | pcs  | 14.00      | 11,200.00
+3  | Hair dryer, 1800 W, with diffuser              | BRIGHTWAY | 1000 | pcs  | 7.80       | 7,800.00
+                                                                 TOTAL USD 30,400.00
+Country of origin: China. Manufacturer: Brightway Home Appliances Co., Ltd.

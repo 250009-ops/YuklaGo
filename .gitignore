@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+dist/
+release/
+*.tsbuildinfo
+
+# Packaged apps and archives (published as GitHub Releases instead)
+YukLaGo-app*/
+*.zip
+*.asar
+
+# Local scratch and old working folders
+_old_*/
+_parts*/
+_spec/
+_to_delete/
+screenshot.png
+sample-*.xml
+shots/
+
+# Secrets and local settings: never commit
+.env
+.env.*
+*.key
+*.pem
+plan-token*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
